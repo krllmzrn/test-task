@@ -1,0 +1,3 @@
+test@gmail.com
+nope@nonexistentdomain12345.com
+admin@example.com
